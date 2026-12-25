@@ -28,6 +28,20 @@ git add .
 git commit -m "Say what changed"
 git push
 ```
+**Milestone (data, analysis, model, dashboard):** branch and pull request
+
+```bash
+git switch main
+git pullgit switch -c milestone-name     # once, at the start
+
+git add .                        # repeat as you work
+git commit -m "Say what changed"
+
+git push -u origin milestone-name   # when finished
+gh pr create --fill
+gh pr diff
+gh pr merge --squash --delete-branch
+```
 
 Before `git add`, check the `git status` list:
 
@@ -49,3 +63,19 @@ deactivate
 | `.venv` is broken or missing | `python3 -m venv .venv`, activate it, `pip install -r requirements.txt` |
 | `git: 'repo' is not a git command` | Use `gh`, not `git` |
 | GitHub asks me to sign in | `gh auth login` |
+
+## Nano keys
+
+| Action | Keys |
+|---|---|
+| Save | Ctrl+O, then Enter |
+| Exit | Ctrl+X |
+| Search | Ctrl+W |
+| Start selecting | Alt+A, then arrow keys |
+| Copy selection | Alt+6 |
+| Cut line or selection | Ctrl+K |
+| Paste | Ctrl+U |
+| Paste from outside nano | Ctrl+Shift+V |
+| Undo / redo | Alt+U / Alt+E |
+| Go to top / bottom | Alt+\ / Alt+/ |
+| Go to line number | Ctrl+_ |
