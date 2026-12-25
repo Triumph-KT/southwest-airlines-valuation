@@ -1,0 +1,51 @@
+# Work routine
+
+## Start
+
+```bash
+cd ~/projects/southwest-airlines-valuation
+source .venv/bin/activate
+git status
+git pull
+```
+
+The prompt should start with `(.venv)`.
+
+## Work
+
+| Task | Command |
+|---|---|
+| Edit a file | `nano src/file.py` (save: Ctrl+O, Enter. Exit: Ctrl+X) |
+| Run a script | `python src/file.py` |
+| Peek at a CSV | `less -S data/raw/bts/file.csv` (quit: q) |
+| Add a library | `pip install name`, then `pip freeze > requirements.txt` |
+
+## Save (after each finished piece of work)
+
+```bash
+git status
+git add .
+git commit -m "Say what changed"
+git push
+```
+
+Before `git add`, check the `git status` list:
+
+- No passwords or keys (keep them in `.env`)
+- No large data files
+
+## Finish
+
+```bash
+git status        # should say: nothing to commit, up to date
+deactivate
+```
+
+## If something breaks
+
+| Problem | Fix |
+|---|---|
+| `ModuleNotFoundError` | `source .venv/bin/activate` |
+| `.venv` is broken or missing | `python3 -m venv .venv`, activate it, `pip install -r requirements.txt` |
+| `git: 'repo' is not a git command` | Use `gh`, not `git` |
+| GitHub asks me to sign in | `gh auth login` |
