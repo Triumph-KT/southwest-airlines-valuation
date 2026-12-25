@@ -28,7 +28,7 @@ git add .
 git commit -m "Say what changed"
 git push
 ```
-**Milestone (data, analysis, model, dashboard):** branch and pull request
+**Every change:** branch and pull request
 
 ```bash
 git switch main
